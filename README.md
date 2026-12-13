@@ -26,7 +26,7 @@
 
 ---
 
-## � Yarışma Hakkında: Vizyon ve Stratejik Önem
+##  Yarışma Hakkında: Vizyon ve Stratejik Önem
 
 TEKNOFEST Havacılık, Uzay ve Teknoloji Festivali kapsamında düzenlenen **Nükleer Enerji Teknolojileri Tasarım Yarışması**, Türkiye’nin enerji bağımsızlığı yolunda attığı en kritik adımlardan biridir. T.C. Enerji ve Tabii Kaynaklar Bakanlığı ile **TENMAK** (Türkiye Enerji, Nükleer ve Maden Araştırma Kurumu) ortaklığında yürütülen bu süreç, sadece bir yarışma değil, aynı zamanda yerli nükleer ekosistemin inşası için bir kuluçka merkezidir. 
 
